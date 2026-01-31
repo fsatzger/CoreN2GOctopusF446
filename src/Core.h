@@ -518,7 +518,7 @@ static inline bool inInterrupt() noexcept
 
 #if STM32H7
 #define TASKMEM
-#elif STM32F4
+#elif 0
 #define TASKMEM __attribute__((section(".ccmram")))
 #else
 #define TASKMEM

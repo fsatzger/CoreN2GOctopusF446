@@ -77,6 +77,9 @@ int main(void)
   initVariant();
 	// Initialise application, which includes setting up any additional clocks
 	AppInit();
+
+	
+
 	AppMain();				// note: app must set up the system tick interrupt, either within FreeRTOS or by calling SysTickInit
 
   //setup();

@@ -71,7 +71,7 @@ extern "C" void * _sbrk(ptrdiff_t incr) noexcept
  */
 void *CoreAllocPermanent(size_t sz, std::align_val_t align) noexcept
 {
-#if STM32F4
+#if 0
 	void *newmem = CoreAllocCCMRAMPermanent(sz, align);
 	if (newmem != nullptr)
 	{

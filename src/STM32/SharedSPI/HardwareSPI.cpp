@@ -75,9 +75,9 @@ HardwareSPI HardwareSPI::SSP5(SPI5, SPI5_IRQn);
 HardwareSPI HardwareSPI::SSP6(SPI6, SPI6_IRQn);
 #endif
 #else
-extern uint8_t _sccmram;
-extern uint8_t _ccmramend;
-#define CAN_USE_DMA(ptr, len) ((ptr) == nullptr || !(ptr >= &_sccmram && ptr <= &_ccmramend))
+//extern uint8_t _sccmram;
+//extern uint8_t _ccmramend;
+#define CAN_USE_DMA(ptr, len) ((ptr) != nullptr )
 
 // Create SPI devices the actual configuration is set later
 #if USE_SSP1
